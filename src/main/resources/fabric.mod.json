@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "hefnerpacks",
+  "version": "1.0.0",
+  "name": "Hefner packs",
+  "description": "Custom texture & visual pack menu with snow and themes",
+  "authors": ["sosonut554"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "hefnerpacks.HefnerPacksMod"
+    ]
+  },
+  "mixins": []
+}
